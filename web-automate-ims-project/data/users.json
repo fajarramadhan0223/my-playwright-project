@@ -1,0 +1,38 @@
+{
+  "super-admin": {
+    "email": "admin_mti@yokke.co.id",
+    "password": "Mti1234567890-"
+  },
+  "inventory-lead": {
+    "email": "inventoryleader@gmail.com",
+    "password": "Mti1234567890-"
+  },
+  "inventory-staff": {
+    "email": "Invent.staff@mail.com",
+    "password": "Mti1234567890-"
+  },
+  "procurement-lead": {
+    "email": "prc_lead@mail.com",
+    "password": "Mti1234567890-"
+  },
+  "procurement-staff": {
+    "email": "prc_staf@mail.com",
+    "password": "Mti1234567890-"
+  },
+  "asset-budgetPlanning": {
+    "email": "asset_budget@mail.com",
+    "password": "Mti1234567890-"
+  },
+  "operational-tp": {
+    "email": "opetepro@gmail.com",
+    "password": "Mti1234567890-"
+  },
+  "vendor-adminPengadaan": {
+    "email": "vendor_pengadaan_qa@mail.com",
+    "password": "Mti1234567890-"
+  },
+  "vendor-adminPemasangan": {
+    "email": "vendor_pemasangan_qa@mail.com",
+    "password": "Mti1234567890-"
+  }
+}

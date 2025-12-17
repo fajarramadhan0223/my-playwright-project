@@ -1,0 +1,94 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test results and reports
+test-results/
+playwright-report/
+test-results.xml
+coverage/       
+*.lcov
+allure-report
+allure-results
+tests
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# Playwright specific
+playwright/.cache/
+playwright/downloads/
+playwright/test-results/
+playwright/playwright-report/
+
+Screenshots and videos from test runs
+screenshots/
+videos/
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.webm
+
+# Temporary files
+tmp/
+temp/ 
+
+features/modul-2-new.feature
+download-results-filter
+
+.qodo
+download-results-filter
+download-results-filter-BA
+download-results-filter-DO 
+download-results-filter-preparition
+
+noteError
+noteErrorModul3
